@@ -52,7 +52,7 @@ for kolonna in ["category", "subcategory", "assignment_group", "location"]:
 # Pats datums modelim neko nedod, bet stunda un nedēļas diena var ietekmēt,
 # cik ātri pieteikumu paņem darbā, tāpēc izvelku tās atsevišķās kolonnās.
 tirs["stunda"] = tirs["opened_at"].dt.hour
-tirs["nedelas_diena"] = tirs["opened_at"].dt.dayofweek  # 0 = pirmdiena
+tirs["nedelas_diena"] = tirs["opened_at"].dt.day_of_week  # 0 = pirmdiena
 
 # Mērķi apgriežu otrādi (1 = SLA pārkāpts), lai "1" nozīmētu problēmu,
 # par kuru modelim būtu jābrīdina.
