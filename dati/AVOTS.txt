@@ -1,0 +1,11 @@
+Datu kopa: Incident management process enriched event log
+Avots: UCI Machine Learning Repository
+Datu kopas lapa: https://archive.ics.uci.edu/dataset/498/incident+management+process+enriched+event+log
+Lejupielādes saite: https://archive.ics.uci.edu/static/public/498/incident+management+process+enriched+event+log.zip
+Lejupielādes datums: 29.11.2026.
+Licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+Autori: Claudio Amaral, Marcelo Fantinato, Sarajane Peres (UCI publicēts 13.07.2019.)
+DOI: 10.24432/C57S4H
+
+Lejupielādēju ZIP arhīvu (2,3 MB), no tā izpakoju failu incident_event_log.csv
+un ieliku šajā mapē bez izmaiņām. Pašu arhīvu repozitorijā neliku, jo arhīvi nav atļauti.
